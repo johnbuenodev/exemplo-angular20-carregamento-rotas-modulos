@@ -1,0 +1,14 @@
+<h1>Dashboard Principal</h1>
+
+<button (click)="navegar('produtos')">Ir para Produtos</button>
+<button (click)="navegar('compras')">Ir para Compras</button>
+<button (click)="navegar('vendas')">Ir para Vendas</button>
+<button (click)="navegar('logistica')">Ir para Logística</button>
+
+<br><br>
+
+<!-- Alternativamente, pode usar routerLink -->
+<a routerLink="/produtos">Produtos</a> |
+<a routerLink="/compras">Compras</a> |
+<a routerLink="/vendas">Vendas</a> |
+<a routerLink="/logistica">Logística</a>
